@@ -12,7 +12,7 @@ A good way to do it is to use the MVC pattern, or one of its variants.
 
 The Model part is often misunderstood : developpers usually uses plain javascript objects without any mapping, validations, etc.
 
-That's where MJS is going strong, looks at all the features bellow.
+That's where MJS is going strong, look at all the features bellow.
 
 ## Main features
 
